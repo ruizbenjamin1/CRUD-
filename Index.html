@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestion de Alumnos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Gestion de Alumnos</h1>
+  </header>
+
+  <main>
+    
+    <section class="form-section">
+      <h2 id="form-titulo">Agregar alumno</h2>
+
+      <div id="mensaje"></div>
+
+      <form id="form-alumno">
+        <input type="hidden" id="id" />
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" />
+          </div>
+
+          <div class="form-group">
+            <label for="apellido">Apellido *</label>
+            <input type="text" id="apellido"  />
+          </div>
+
+          <div class="form-group">
+            <label for="edad">Edad</label>
+            <input type="number" id="edad"  min="1" max="99" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email"  />
+          </div>
+
+          <div class="form-group">
+            <label for="comision">Comisión</label>
+            <select id="comision">
+              <option value="A">1</option>
+              <option value="B">2</option>
+              <option value="C">3</option>
+            </select>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label>
+              <input type="checkbox" id="activo" checked />
+              Activo
+            </label>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="btn-guardar">Guardar</button>
+          <button type="button" id="btn-cancelar" class="btn-secondary hidden">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Alumnos</h2>
+        <span id="contador" class="badge">0</span>
+      </div>
+      <div id="lista-alumnos" class="lista">
+        <p class="cargando">Cargando...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

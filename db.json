@@ -1,0 +1,23 @@
+{
+  "alumnos": [
+    {
+      "id": "1",
+      "nombre": "Ana",
+      "apellido": "Gomez",
+      "edad": 20,
+      "email": "ana@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Lucas",
+      "apellido": "Perez",
+      "edad": 22,
+      "email": "lucas@gmail.com",
+      "comision": "B",
+      "activo": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
